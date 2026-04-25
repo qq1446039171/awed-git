@@ -20,7 +20,7 @@ export GITHUB_TOKEN="ghp_xxxxxxxxxxxx"
 #### 使用
 
 ```bash
-aw-git init
+aw-github init
 ```
 
 按提示输入仓库名称、描述、是否私有，即可创建并推送。
