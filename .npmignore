@@ -1,0 +1,12 @@
+# npm specific
+*.log
+.DS_Store
+
+# development files
+test.js
+.git
+.gitignore
+*.md
+
+# local config
+.env
